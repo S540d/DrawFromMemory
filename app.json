@@ -2,7 +2,7 @@
   "expo": {
     "name": "Merke und Male",
     "slug": "merke-und-male",
-    "version": "1.9.1",
+    "version": "1.10.0",
     "platforms": ["ios", "android", "web"],
     "orientation": "default",
     "icon": "./assets/icons/app-icon.png",
@@ -10,7 +10,6 @@
     "scheme": "merkeundmale",
     "primaryColor": "#A9DCEB",
     "description": "Gedächtnistraining für Kinder: Merken, Malen, Lernen! Eine pädagogisch wertvolle App für spielerisches Lernen.",
-    "privacy": "public",
     "assetBundlePatterns": ["assets/**/*"],
     "ios": {
       "icon": "./assets/icons/app-icon.png",
@@ -31,11 +30,8 @@
       },
       "package": "com.s540d.merkeundmale",
       "permissions": [],
-      "versionCode": 72,
-      "minSdkVersion": 26,
-      "newArchEnabled": false,
-      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.s540d.merkeundmale",
-      "privacyPolicy": "https://s540d.github.io/DrawFromMemory/PRIVACY_POLICY.html"
+      "versionCode": 73,
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.s540d.merkeundmale"
     },
     "web": {
       "favicon": "./assets/icons/favicon.png",
@@ -77,7 +73,16 @@
         }
       ],
       "./plugins/withAndroidResizeableActivity.js",
-      "expo-sharing"
+      "expo-sharing",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
