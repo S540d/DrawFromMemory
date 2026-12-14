@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-14 (versionCode 73)
+
 ### Changed
 
 - Expo SDK 55 → 58: React Native 0.83 → 0.88, React 19.3, Skia 2.14, Reanimated 4.7, Sentry 8, expo-router 58 (#391)

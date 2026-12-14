@@ -5,7 +5,7 @@
 **Merke und Male** — Gedächtnistraining-App für Kinder (React Native / Expo).
 Spieler sehen ein Bild kurz, zeichnen es aus dem Gedächtnis, vergleichen das Ergebnis.
 
-- **Aktuell: v1.9.1** (package.json + app.json; versionCode 72) — **Play Store: v1.8.0 / versionCode 69**; v1.9.1 ist Release-Kandidat (versionCodes 70 und 71/v1.9.0 wurden nie im Store veröffentlicht)
+- **Aktuell: v1.10.0** (package.json + app.json; versionCode 73) — Release-Kandidat mit Expo SDK 58 und R8; **Play Store: v1.9.1 / versionCode 72** (Rollout-Stand siehe #303; versionCodes 70 und 71/v1.9.0 wurden nie vollständig ausgerollt)
 - **Mindestanforderung Android: API 24 (Android 7.0)** — RN-Default, gilt unter SDK 55 und 58. Bewusst nicht auf 26 angehoben, damit das Nexus 6 (API 25) als Testgerät nutzbar bleibt (Entscheidung 2026-11-14, #302). Falls doch angehoben werden soll: nur über das Plugin `expo-build-properties`, `android.minSdkVersion` in `app.json` wird von Expo ignoriert.
 - **Live Demo:** https://s540d.github.io/DrawFromMemory/
 - **Repo:** https://github.com/S540d/DrawFromMemory
