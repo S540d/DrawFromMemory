@@ -5,7 +5,7 @@
 **Merke und Male** — Gedächtnistraining-App für Kinder (React Native / Expo).
 Spieler sehen ein Bild kurz, zeichnen es aus dem Gedächtnis, vergleichen das Ergebnis.
 
-- **Aktuell: v1.10.0** (package.json + app.json; versionCode 73) — Release-Kandidat mit Expo SDK 58 und R8; **Play Store: v1.9.1 / versionCode 72** (Rollout-Stand siehe #303; versionCodes 70 und 71/v1.9.0 wurden nie vollständig ausgerollt)
+- **Aktuell: v1.10.0** (package.json + app.json; versionCode 73, Tag `v1.10.0`) — Expo SDK 58, R8 aktiv; **Play Store: v1.10.0 / versionCode 73** (Upload 2026-12-14). Audit-Allowlist leer.
 - **Mindestanforderung Android: API 24 (Android 7.0)** — RN-Default, gilt unter SDK 55 und 58. Bewusst nicht auf 26 angehoben, damit das Nexus 6 (API 25) als Testgerät nutzbar bleibt (Entscheidung 2026-11-14, #302). Falls doch angehoben werden soll: nur über das Plugin `expo-build-properties`, `android.minSdkVersion` in `app.json` wird von Expo ignoriert.
 - **Live Demo:** https://s540d.github.io/DrawFromMemory/
 - **Repo:** https://github.com/S540d/DrawFromMemory
@@ -65,6 +65,8 @@ npm run build:android:local        # Lokaler EAS-Build (preview; :local:producti
 npm run validate                   # Release-Validierung (Versionen, CHANGELOG, Lint, tsc, Tests, Audit, Web+Android-Bundle)
 npm run deploy:ghpages             # Deployment auf GitHub Pages
 ```
+
+> **Android-Release-Build (seit 1.10.0, #386):** R8 ist aktiv (`expo-build-properties`). Die Mapping-Datei steckt in der AAB (`BUNDLE-METADATA/…/proguard.map`), die Play Console liest sie automatisch, ein separater Upload ist nicht nötig. Der lokale EAS-Build belegt zeitweise ~12 GB in `~/tmp/eas-build`; bei < 6 GB frei vorher `npm cache clean --force`.
 
 **Branch-Strategie:** `feature/issue-XXX → testing → main` (`staging` entfernt 2026-06-03, Issue #7).
 
@@ -244,7 +246,7 @@ Niemals `rotation`/`origin`-Props an SVG-Elemente geben, die auch auf Web gerend
 
 ## Wachstums-Roadmap (Issue #219)
 
-Übergeordneter Plan für nachhaltiges Wachstum im Play Store. Stand: Play Store @ v1.8.0 / versionCode 69, `main` = `testing` @ v1.9.1 / versionCode 72 = Release-Kandidat (v1.9.0/vc71 wegen Splash-Crash #381 nicht veröffentlicht). 1.9.x enthält gegenüber 1.8.0 User-Facing-Änderungen (neues Icon/Farben, Pause-Dialog, Einstellungs-Gruppierung, Impressum, Startseiten-Redesign) — Details im `CHANGELOG.md` unter [1.9.0]. Themen-Packs sind über `LevelImage.pack?: string` getaggt; neue Packs brauchen Render-Dateien in `components/levelImages/` + Registry-/Pool-Einträge, visueller Stil verbindlich laut [`docs/ILLUSTRATION_STYLEGUIDE.md`](docs/ILLUSTRATION_STYLEGUIDE.md).
+Übergeordneter Plan für nachhaltiges Wachstum im Play Store. Stand: Play Store @ v1.10.0 / versionCode 73 (2026-12-14), `main` = `testing`. 1.9.x enthält gegenüber 1.8.0 User-Facing-Änderungen (neues Icon/Farben, Pause-Dialog, Einstellungs-Gruppierung, Impressum, Startseiten-Redesign) — Details im `CHANGELOG.md` unter [1.9.0]. Themen-Packs sind über `LevelImage.pack?: string` getaggt; neue Packs brauchen Render-Dateien in `components/levelImages/` + Registry-/Pool-Einträge, visueller Stil verbindlich laut [`docs/ILLUSTRATION_STYLEGUIDE.md`](docs/ILLUSTRATION_STYLEGUIDE.md).
 
 Vollständige P0/P1/P2-Statustabellen und Themen-Pack-Architektur-Details: [`docs/ROADMAP.md`](docs/ROADMAP.md).
 

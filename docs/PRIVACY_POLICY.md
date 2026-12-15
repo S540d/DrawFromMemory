@@ -1,6 +1,6 @@
 # Datenschutzerklärung - Merke und Male
 
-**Letzte Aktualisierung:** 1. Februar 2026
+**Letzte Aktualisierung:** 15. Dezember 2026
 
 ## Übersicht
 
@@ -19,8 +19,11 @@
 
 ## 1. Verantwortlicher
 
-**Entwickler:** S540d
-**Kontakt:** https://github.com/S540d/DrawFromMemory/issues
+**Verantwortlicher:** Sven Strohkark, Meisenstraße 12, 14612 Falkensee, Deutschland
+**Entwickler (Google Play):** devsven
+**E-Mail:** devsven@posteo.de
+**Impressum:** https://s540d.github.io/impressum.html
+**Weitere Kontaktmöglichkeit:** https://github.com/S540d/DrawFromMemory/issues
 **App-Name:** Merke und Male
 **Package Name:** com.s540d.merkeundmale
 

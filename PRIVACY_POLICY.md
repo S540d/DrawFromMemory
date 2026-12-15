@@ -1,10 +1,17 @@
 # Privacy Policy for Merke und Male
 
-**Effective Date:** April 5, 2026
+**Effective Date:** December 15, 2026
 
 ## Introduction
 
-Welcome to Merke und Male ("we", "our", "us"). This Privacy Policy explains how our mobile application ("App") handles user information.
+Welcome to Merke und Male ("we", "our", "us"). This Privacy Policy explains how our mobile application ("App", Google Play package `com.s540d.merkeundmale`) handles user information.
+
+## Controller
+
+- **Controller:** Sven Strohkark, Meisenstraße 12, 14612 Falkensee, Germany
+- **Developer (Google Play):** devsven
+- **Email:** devsven@posteo.de
+- **Legal notice (Impressum):** https://s540d.github.io/impressum.html
 
 ## Information We Collect
 
@@ -102,5 +109,5 @@ This App complies with:
 
 ---
 
-**Last Updated:** April 5, 2026
+**Last Updated:** December 15, 2026
 **Version:** 1.0
