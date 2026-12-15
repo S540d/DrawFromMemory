@@ -1,10 +1,10 @@
-# Privacy Policy - Merke und Male
+# Privacy Policy - Remember & Draw
 
 **Last Updated:** December 15, 2026
 
 ## Overview
 
-"Merke und Male" (hereinafter "the App") is a children's app for memory training. Protecting your privacy, especially children's privacy, is our highest priority.
+"Remember & Draw" (hereinafter "the App") is a children's app for memory training. Protecting your privacy, especially children's privacy, is our highest priority.
 
 ## Summary
 
@@ -24,7 +24,7 @@
 **Email:** devsven@posteo.de
 **Legal notice (Impressum):** https://s540d.github.io/impressum.html
 **Other contact:** https://github.com/S540d/DrawFromMemory/issues
-**App Name:** Merke und Male
+**App Name:** Remember & Draw (translated: "Merke und Male" (German), "Recuerda y Dibuja" (Spanish), "Mémorise et Dessine" (French), "Ricorda e Disegna" (Italian), "Onthoud en Teken" (Dutch), "Zapamiętaj i Rysuj" (Polish))
 **Package Name:** com.s540d.merkeundmale
 
 ---
@@ -122,7 +122,7 @@ Since the app does not collect personal data, most GDPR rights are not applicabl
 
 **How to delete all app data:**
 
-1. **Android:** Settings → Apps → Merke und Male → Storage → Clear Data
+1. **Android:** Settings → Apps → Remember & Draw → Storage → Clear Data
 2. **iOS:** Uninstall the app
 
 Uninstalling the app completely removes all locally stored data from the device.
@@ -192,7 +192,7 @@ You can review the code and verify that no data is actually collected.
 
 ## Summary for Parents
 
-**"Merke und Male" is a safe, ad-free children's app:**
+**"Remember & Draw" is a safe, ad-free children's app:**
 
 ✅ Collects **no** personal data
 ✅ Works **fully offline**

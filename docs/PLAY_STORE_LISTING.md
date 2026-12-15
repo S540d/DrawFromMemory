@@ -9,10 +9,24 @@ Quelle: Issue [#243](https://github.com/S540d/DrawFromMemory/issues/243) (Store-
 
 ## 1. Titel (max. 30 Zeichen)
 
-| Sprache | Titel          | Zeichen |
-| ------- | -------------- | ------- |
-| DE      | Merke und Male | 14      |
-| EN      | Merke und Male | 14      |
+| Sprache | Titel               | Zeichen |
+| ------- | ------------------- | ------- |
+| DE      | Merke und Male      | 14      |
+| EN      | Remember & Draw     | 15      |
+| ES      | Recuerda y Dibuja   | 17      |
+| FR      | Mémorise et Dessine | 19      |
+| IT      | Ricorda e Disegna   | 17      |
+| NL      | Onthoud en Teken    | 16      |
+| PL      | Zapamiętaj i Rysuj  | 18      |
+| übrige  | Remember & Draw     | 15      |
+
+> Der Titel entspricht in jeder Sprache dem App-Namen in der App (`locales/<lang>/translations.json` → `app.name`) und dem Namen unter dem App-Icon (`locales/<lang>/app-metadata.json`, eingebunden über `locales` in `app.json`). Sprachen ohne eigene App-Übersetzung (DA, FI, AR und automatisch übersetzte Listings) bekommen den englischen Titel; in der Play Console den Titel dort **manuell** setzen, damit die automatische Übersetzung keinen abweichenden Namen erzeugt.
+>
+> ⚠️ **Datenschutzerklärung synchron halten:** Google lehnt Updates ab, wenn die Datenschutzerklärung den Store-Namen nicht nennt („App or developer details don't match“, Dez. 2026). Neue oder geänderte Titel immer zuerst in `public/privacy-policy*.html` (und `docs/PRIVACY_POLICY*.md`) eintragen und deployen, erst danach in der Play Console ändern.
+
+------- | -------------- | ------- |
+| DE | Merke und Male | 14 |
+| EN | Merke und Male | 14 |
 
 > Der App-Name bleibt in allen Sprachen identisch (Markenname, entspricht `app.json` / Package `com.s540d.merkeundmale`). Keyword-Ergänzungen im Titel (z. B. „– Memory für Kinder") sind möglich, aber bewusst weggelassen: Der Titel bleibt kurz und einprägsam, Keywords stehen in Kurz- und Langbeschreibung.
 

@@ -24,7 +24,7 @@
 **E-Mail:** devsven@posteo.de
 **Impressum:** https://s540d.github.io/impressum.html
 **Weitere Kontaktmöglichkeit:** https://github.com/S540d/DrawFromMemory/issues
-**App-Name:** Merke und Male
+**App-Name:** Merke und Male (übersetzt: „Remember & Draw“ (Englisch sowie Sprachen ohne eigene Übersetzung), „Recuerda y Dibuja“ (Spanisch), „Mémorise et Dessine“ (Französisch), „Ricorda e Disegna“ (Italienisch), „Onthoud en Teken“ (Niederländisch), „Zapamiętaj i Rysuj“ (Polnisch))
 **Package Name:** com.s540d.merkeundmale
 
 ---
