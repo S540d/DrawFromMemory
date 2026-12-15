@@ -1,10 +1,10 @@
-# Privacy Policy for Merke und Male
+# Privacy Policy for Remember & Draw (Merke und Male)
 
 **Effective Date:** December 15, 2026
 
 ## Introduction
 
-Welcome to Merke und Male ("we", "our", "us"). This Privacy Policy explains how our mobile application ("App", Google Play package `com.s540d.merkeundmale`) handles user information.
+Welcome to Remember & Draw ("we", "our", "us"). This Privacy Policy explains how our mobile application ("App", Google Play package `com.s540d.merkeundmale`) handles user information.
 
 ## Controller
 
@@ -12,12 +12,13 @@ Welcome to Merke und Male ("we", "our", "us"). This Privacy Policy explains how 
 - **Developer (Google Play):** devsven
 - **Email:** devsven@posteo.de
 - **Legal notice (Impressum):** https://s540d.github.io/impressum.html
+- **App name:** Remember & Draw (translated: "Merke und Male" (German), "Recuerda y Dibuja" (Spanish), "Mémorise et Dessine" (French), "Ricorda e Disegna" (Italian), "Onthoud en Teken" (Dutch), "Zapamiętaj i Rysuj" (Polish))
 
 ## Information We Collect
 
 ### Data Storage
 
-Merke und Male is designed with privacy in mind. All game data is stored locally on your device using AsyncStorage. We do not collect, transmit, or store any personal information on external servers.
+Remember & Draw is designed with privacy in mind. All game data is stored locally on your device using AsyncStorage. We do not collect, transmit, or store any personal information on external servers.
 
 The following data is stored locally on your device:
 
@@ -50,7 +51,7 @@ The App does not integrate any analytics, advertising, or social media SDKs. The
 
 ## Children's Privacy
 
-Merke und Male is suitable for children. Since we do not collect any personal information, we comply with children's privacy regulations including COPPA (Children's Online Privacy Protection Act).
+Remember & Draw is suitable for children. Since we do not collect any personal information, we comply with children's privacy regulations including COPPA (Children's Online Privacy Protection Act).
 
 ## Data Security
 
@@ -105,7 +106,7 @@ This App complies with:
 
 ## Summary
 
-**In short:** Merke und Male stores everything locally on your device. We don't collect, transmit, or store any data on servers. Your privacy is fully protected.
+**In short:** Remember & Draw stores everything locally on your device. We don't collect, transmit, or store any data on servers. Your privacy is fully protected.
 
 ---
 
