@@ -2,7 +2,7 @@
   "expo": {
     "name": "Merke und Male",
     "slug": "merke-und-male",
-    "version": "1.10.0",
+    "version": "1.10.1",
     "platforms": ["ios", "android", "web"],
     "orientation": "default",
     "icon": "./assets/icons/app-icon.png",
@@ -39,7 +39,7 @@
       },
       "package": "com.s540d.merkeundmale",
       "permissions": [],
-      "versionCode": 73,
+      "versionCode": 74,
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.s540d.merkeundmale"
     },
     "web": {

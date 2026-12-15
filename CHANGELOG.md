@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.1] - 2026-12-15 (versionCode 74)
+
 ### Changed
 
 - App-Name unter dem Icon folgt der Gerätesprache (z. B. „Remember & Draw“ auf Englisch, „Recuerda y Dibuja“ auf Spanisch), passend zu den übersetzten Play-Store-Titeln; Datenschutzerklärung nennt alle übersetzten Namen
