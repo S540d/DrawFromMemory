@@ -11,6 +11,15 @@
     "primaryColor": "#A9DCEB",
     "description": "Gedächtnistraining für Kinder: Merken, Malen, Lernen! Eine pädagogisch wertvolle App für spielerisches Lernen.",
     "assetBundlePatterns": ["assets/**/*"],
+    "locales": {
+      "de": "./locales/de/app-metadata.json",
+      "en": "./locales/en/app-metadata.json",
+      "es": "./locales/es/app-metadata.json",
+      "fr": "./locales/fr/app-metadata.json",
+      "it": "./locales/it/app-metadata.json",
+      "nl": "./locales/nl/app-metadata.json",
+      "pl": "./locales/pl/app-metadata.json"
+    },
     "ios": {
       "icon": "./assets/icons/app-icon.png",
       "supportsTablet": true,

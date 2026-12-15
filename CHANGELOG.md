@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- App-Name unter dem Icon folgt der Gerätesprache (z. B. „Remember & Draw“ auf Englisch, „Recuerda y Dibuja“ auf Spanisch), passend zu den übersetzten Play-Store-Titeln; Datenschutzerklärung nennt alle übersetzten Namen
+
 ### Fixed
 
 - Datenschutzerklärung nennt App („Merke und Male“, Package `com.s540d.merkeundmale`), Play-Entwicklernamen „devsven“ und Verantwortlichen (Name, Anschrift, E-Mail, Impressum) eindeutig; EN-Fassung trug noch den alten Namen „Remember and Draw“. Behebt die Play-Store-Ablehnung „Invalid Privacy policy – App or developer details don’t match“
