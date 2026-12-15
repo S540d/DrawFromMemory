@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Datenschutzerklärung nennt App („Merke und Male“, Package `com.s540d.merkeundmale`), Play-Entwicklernamen „devsven“ und Verantwortlichen (Name, Anschrift, E-Mail, Impressum) eindeutig; EN-Fassung trug noch den alten Namen „Remember and Draw“. Behebt die Play-Store-Ablehnung „Invalid Privacy policy – App or developer details don’t match“
+
 ## [1.10.0] - 2026-12-14 (versionCode 73)
 
 ### Changed
