@@ -1,8 +1,8 @@
 {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "name": "merke-und-male",
   "buildDate": "2026-12-15",
-  "buildTime": 1797364291965,
-  "timestamp": "2026-12-15T19:51:31.965Z",
-  "commit": "61570b8be2de08a665d5ce30cb1cfd7a3eb349d8"
+  "buildTime": 1797368483825,
+  "timestamp": "2026-12-15T21:01:23.825Z",
+  "commit": "562f778aadc81c7be34644c90fd4cf401fd03d9d"
 }
