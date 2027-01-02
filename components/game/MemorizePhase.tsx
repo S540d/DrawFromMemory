@@ -54,7 +54,7 @@ export default function MemorizePhase({
               />
             </ErrorBoundary>
             <Text style={[styles.imageName, { color: colors.text.primary }]}>
-              {currentLang === 'en' ? currentImage.displayNameEn : currentImage.displayName}
+              {currentLang === 'de' ? currentImage.displayName : currentImage.displayNameEn}
             </Text>
             <Text style={[styles.imageInfo, { color: colors.text.secondary }]}>
               {t('game.memorize.imageInfo', {
