@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Rückmeldung zur Bewertung erscheint auf Spanisch, Französisch, Italienisch, Niederländisch und Polnisch jetzt in der gewählten Sprache statt auf Deutsch. Bildnamen sind dort englisch statt deutsch, weil es sie nur auf Deutsch und Englisch gibt (#434)
+
 ## [1.10.1] - 2026-12-15 (versionCode 74)
 
 ### Changed

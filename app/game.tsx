@@ -176,7 +176,7 @@ export default function GameScreen() {
     }
   }, [isTutorial, userRating]);
 
-  const levelName = currentLang === 'en' ? currentImage?.displayNameEn : currentImage?.displayName;
+  const levelName = currentLang === 'de' ? currentImage?.displayName : currentImage?.displayNameEn;
 
   return (
     <View

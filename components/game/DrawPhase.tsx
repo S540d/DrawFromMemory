@@ -25,7 +25,7 @@ export default function DrawPhase({
   const { t } = useTranslation();
   const { colors } = useTheme();
 
-  const levelName = currentLang === 'en' ? currentImage?.displayNameEn : currentImage?.displayName;
+  const levelName = currentLang === 'de' ? currentImage?.displayName : currentImage?.displayNameEn;
 
   // Querformat: Werkzeugleiste steht neben statt unter der Zeichenfläche,
   // damit die Zeichenfläche die verfügbare Höhe voll ausnutzt (Issue #279, 2.4).
