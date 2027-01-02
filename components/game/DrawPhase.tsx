@@ -231,7 +231,10 @@ export default function DrawPhase({
           </Text>
         </View>
         <TouchableOpacity
-          style={[styles.hintButton, hasUsedHint && styles.hintButtonUsed]}
+          style={[
+            styles.hintButton,
+            hasUsedHint && [styles.hintButtonUsed, { backgroundColor: colors.border }],
+          ]}
           onPress={() => {
             if (!hasUsedHint) {
               onUseHint();
@@ -338,7 +341,6 @@ const styles = StyleSheet.create({
     ...Colors.shadow.small,
   },
   hintButtonUsed: {
-    backgroundColor: Colors.border,
     opacity: 0.5,
   },
   hintButtonContent: {
@@ -484,7 +486,7 @@ const styles = StyleSheet.create({
   primaryButtonText: {
     fontSize: FontSize.md,
     fontWeight: FontWeight.bold,
-    color: Colors.background,
+    color: Colors.drawing.white,
   },
   secondaryButton: {
     flex: 1,

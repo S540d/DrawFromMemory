@@ -28,6 +28,17 @@ jest.mock('react-native-reanimated', () => {
   };
 });
 
+jest.mock('../../services/ThemeContext', () => ({
+  useTheme: () => ({
+    colors: {
+      surface: '#f0f0f0',
+      border: '#ddd',
+      primary: '#6200ee',
+      text: { primary: '#000', secondary: '#666', light: '#999' },
+    },
+  }),
+}));
+
 import { Badge, CountBadge } from '../Badge';
 import { Chip, ChipGroup } from '../Chip';
 import { Button } from '../Button';

@@ -99,7 +99,12 @@ export default function TutorialOverlay({ phase, onDismiss }: Props) {
           {PHASE_ORDER.map((_, i) => (
             <View
               key={i}
-              style={[styles.stepDot, i < currentStep ? styles.stepDotDone : styles.stepDotPending]}
+              style={[
+                styles.stepDot,
+                i < currentStep
+                  ? styles.stepDotDone
+                  : [styles.stepDotPending, { backgroundColor: colors.text.light }],
+              ]}
             />
           ))}
         </View>
@@ -171,7 +176,6 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.primary,
   },
   stepDotPending: {
-    backgroundColor: Colors.text.light,
     opacity: 0.4,
   },
   emoji: {
