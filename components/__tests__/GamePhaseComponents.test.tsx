@@ -167,6 +167,14 @@ describe('MemorizePhase', () => {
     const texts = getAllTexts(UNSAFE_getAllByType);
     expect(texts).toContain('Sonne');
   });
+
+  it('falls back to the English name outside de/en', () => {
+    const { UNSAFE_getAllByType } = render(
+      <MemorizePhase {...baseProps} currentImage={mockImage} currentLang="es" />,
+    );
+    const texts = getAllTexts(UNSAFE_getAllByType);
+    expect(texts).toContain('Sun');
+  });
 });
 
 // ─── DrawPhase ───────────────────────────────────────────────────────────────
@@ -314,6 +322,21 @@ describe('ResultPhase', () => {
     const texts = getAllTexts(UNSAFE_getAllByType);
     // RatingManager returns language-specific message; currentLang='en' in resultProps
     expect(texts).toContain('feedback-en-5');
+  });
+
+  it.each([
+    [1, 'game.result.feedback1'],
+    [2, 'game.result.feedback1'],
+    [3, 'game.result.feedback3'],
+    [4, 'game.result.feedback4'],
+    [5, 'game.result.feedback5'],
+  ])('uses the translated feedback outside de/en (%i stars)', (stars, key) => {
+    const { UNSAFE_getAllByType } = render(
+      <ResultPhase {...resultProps} currentLang="es" userRating={stars} />,
+    );
+    const texts = getAllTexts(UNSAFE_getAllByType);
+    expect(texts).toContain(key);
+    expect(texts).not.toContain(`feedback-de-${stars}`);
   });
 
   it('selects feedback once per rating, not on every re-render', () => {

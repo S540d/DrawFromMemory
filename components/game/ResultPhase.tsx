@@ -56,11 +56,15 @@ export default function ResultPhase({
     () => (userRating >= 1 && userRating <= 5 ? getRatingFeedback(userRating as StarRating) : null),
     [userRating],
   );
-  const feedbackText = feedback
-    ? currentLang === 'en'
-      ? feedback.messageEn
-      : feedback.message
-    : t('game.result.tapStars');
+  // Die rotierenden Texte gibt es nur auf Deutsch und Englisch, alle anderen
+  // Sprachen nutzen die übersetzte Rückmeldung aus locales/.
+  const getFeedbackText = () => {
+    if (!feedback) return t('game.result.tapStars');
+    if (currentLang === 'de') return feedback.message;
+    if (currentLang === 'en') return feedback.messageEn;
+    return t(`game.result.feedback${feedback.stars <= 2 ? 1 : feedback.stars}`);
+  };
+  const feedbackText = getFeedbackText();
 
   const imageSize = Math.min(Math.max(screenWidth * 0.44, 140), 220);
 

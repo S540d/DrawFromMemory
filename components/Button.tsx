@@ -5,12 +5,15 @@ import Animated, { useSharedValue, useAnimatedStyle, withSpring } from 'react-na
 import { Pressable } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import Colors from '../constants/Colors';
+import { useTheme, type ThemeColors } from '@services/ThemeContext';
 import { Spacing, FontSize, FontWeight, BorderRadius } from '../constants/Layout';
 
 type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger';
 type ButtonSize = 'sm' | 'md' | 'lg';
 
-const VARIANT_STYLES: Record<ButtonVariant, { container: ViewStyle; text: TextStyle }> = {
+const getVariantStyles = (
+  colors: ThemeColors,
+): Record<ButtonVariant, { container: ViewStyle; text: TextStyle }> => ({
   primary: {
     container: {
       overflow: 'hidden',
@@ -20,18 +23,18 @@ const VARIANT_STYLES: Record<ButtonVariant, { container: ViewStyle; text: TextSt
   },
   secondary: {
     container: {
-      backgroundColor: Colors.surface,
+      backgroundColor: colors.surface,
       borderWidth: 2,
-      borderColor: Colors.primary,
+      borderColor: colors.primary,
       ...Colors.shadow.small,
     },
-    text: { color: Colors.primary },
+    text: { color: colors.primary },
   },
   ghost: {
     container: {
       backgroundColor: 'transparent',
     },
-    text: { color: Colors.primary },
+    text: { color: colors.primary },
   },
   danger: {
     container: {
@@ -40,7 +43,7 @@ const VARIANT_STYLES: Record<ButtonVariant, { container: ViewStyle; text: TextSt
     },
     text: { color: Colors.drawing.white },
   },
-};
+});
 
 const SIZE_STYLES: Record<ButtonSize, { container: ViewStyle; text: TextStyle }> = {
   sm: {
@@ -108,6 +111,7 @@ export function Button({
 }) {
   const scale = useSharedValue(1);
   const reduceMotion = useReduceMotion();
+  const { colors } = useTheme();
 
   const animatedStyle = useAnimatedStyle(() => ({
     transform: [{ scale: scale.value }],
@@ -123,7 +127,7 @@ export function Button({
     scale.value = withSpring(1, { damping: 15, stiffness: 300 });
   };
 
-  const variantStyle = VARIANT_STYLES[variant];
+  const variantStyle = getVariantStyles(colors)[variant];
   const sizeStyle = SIZE_STYLES[size];
   const isDisabled = disabled || loading;
 
@@ -157,7 +161,7 @@ export function Button({
         {loading ? (
           <ActivityIndicator
             color={
-              variant === 'primary' || variant === 'danger' ? Colors.drawing.white : Colors.primary
+              variant === 'primary' || variant === 'danger' ? Colors.drawing.white : colors.primary
             }
             size="small"
           />

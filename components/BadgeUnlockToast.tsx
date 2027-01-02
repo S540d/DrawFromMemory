@@ -10,7 +10,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 import { useTranslation } from '@services/i18n';
-import Colors from '../constants/Colors';
+import { useTheme } from '@services/ThemeContext';
 import { BorderRadius, FontSize, FontWeight, Spacing } from '../constants/Layout';
 import type { AchievementDef } from '@services/AchievementManager';
 
@@ -29,6 +29,7 @@ const FADE_MS = 280;
 export default function BadgeUnlockToast({ achievement, onHide }: Props) {
   const { t } = useTranslation();
   const reduceMotion = useReduceMotion();
+  const { colors } = useTheme();
   const translateY = useSharedValue(-80);
   const opacity = useSharedValue(0);
 
@@ -64,16 +65,24 @@ export default function BadgeUnlockToast({ achievement, onHide }: Props) {
 
   return (
     <Animated.View
-      style={[styles.toast, animStyle]}
+      style={[
+        styles.toast,
+        {
+          backgroundColor: colors.surface,
+          borderColor: colors.primary,
+          shadowColor: colors.primary,
+        },
+        animStyle,
+      ]}
       pointerEvents="none"
       testID="badge-unlock-toast"
     >
       <Text style={styles.emoji}>{achievement.emoji}</Text>
       <View style={styles.textCol}>
-        <Text style={styles.title} numberOfLines={1}>
+        <Text style={[styles.title, { color: colors.primary }]} numberOfLines={1}>
           {t('achievements.unlocked')}
         </Text>
-        <Text style={styles.subtitle} numberOfLines={1}>
+        <Text style={[styles.subtitle, { color: colors.text.primary }]} numberOfLines={1}>
           {t(achievement.titleKey)}
         </Text>
       </View>
@@ -91,11 +100,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingVertical: Spacing.md,
     paddingHorizontal: Spacing.lg,
-    backgroundColor: Colors.surface,
     borderRadius: BorderRadius.xl,
     borderWidth: 1.5,
-    borderColor: Colors.primary,
-    shadowColor: Colors.primary,
     shadowOpacity: 0.25,
     shadowRadius: 12,
     shadowOffset: { width: 0, height: 4 },
@@ -112,14 +118,12 @@ const styles = StyleSheet.create({
   title: {
     fontSize: FontSize.xs,
     fontWeight: FontWeight.bold,
-    color: Colors.primary,
     textTransform: 'uppercase',
     letterSpacing: 0.8,
   },
   subtitle: {
     fontSize: FontSize.md,
     fontWeight: FontWeight.semibold,
-    color: Colors.text.primary,
     marginTop: 2,
   },
 });

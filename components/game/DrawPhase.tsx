@@ -25,7 +25,7 @@ export default function DrawPhase({
   const { t } = useTranslation();
   const { colors } = useTheme();
 
-  const levelName = currentLang === 'en' ? currentImage?.displayNameEn : currentImage?.displayName;
+  const levelName = currentLang === 'de' ? currentImage?.displayName : currentImage?.displayNameEn;
 
   // Querformat: Werkzeugleiste steht neben statt unter der Zeichenfläche,
   // damit die Zeichenfläche die verfügbare Höhe voll ausnutzt (Issue #279, 2.4).
@@ -231,7 +231,10 @@ export default function DrawPhase({
           </Text>
         </View>
         <TouchableOpacity
-          style={[styles.hintButton, hasUsedHint && styles.hintButtonUsed]}
+          style={[
+            styles.hintButton,
+            hasUsedHint && [styles.hintButtonUsed, { backgroundColor: colors.border }],
+          ]}
           onPress={() => {
             if (!hasUsedHint) {
               onUseHint();
@@ -338,7 +341,6 @@ const styles = StyleSheet.create({
     ...Colors.shadow.small,
   },
   hintButtonUsed: {
-    backgroundColor: Colors.border,
     opacity: 0.5,
   },
   hintButtonContent: {
@@ -484,7 +486,7 @@ const styles = StyleSheet.create({
   primaryButtonText: {
     fontSize: FontSize.md,
     fontWeight: FontWeight.bold,
-    color: Colors.background,
+    color: Colors.drawing.white,
   },
   secondaryButton: {
     flex: 1,
