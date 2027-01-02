@@ -10,6 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Rückmeldung zur Bewertung erscheint auf Spanisch, Französisch, Italienisch, Niederländisch und Polnisch jetzt in der gewählten Sprache statt auf Deutsch. Bildnamen sind dort englisch statt deutsch, weil es sie nur auf Deutsch und Englisch gibt (#434)
+- **Farben folgen überall dem gewählten Design (#435):** Sprechblase von Mali, Freischalt-Hinweise und Filter-Chips nutzten feste helle Farben und blieben im Dark Mode weiß bzw. kontrastarm. Die doppelte Palette in `constants/Colors.ts` ist entfernt.
+
+### Security
+
+- `js-yaml`, `node-forge` und `ws` auf gepatchte Versionen; `domutils` und `parse5` befristet bis 2027-02-28 akzeptiert (nicht im App-Bundle).
 
 ## [1.10.1] - 2026-12-15 (versionCode 74)
 

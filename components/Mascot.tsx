@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, StyleSheet, Pressable } from 'react-native';
 import Svg, { Circle, Ellipse, Path, Polygon } from 'react-native-svg';
 import Colors from '../constants/Colors';
+import { useTheme } from '@services/ThemeContext';
 import { BorderRadius, FontSize, FontWeight, Spacing } from '../constants/Layout';
 import type { MascotMood } from '@services/MascotManager';
 
@@ -39,6 +40,7 @@ export default function Mascot({
   testID = 'mascot',
   accessibilityLabel,
 }: MascotProps) {
+  const { colors } = useTheme();
   const { body } = MOOD_COLORS[mood];
   const eyeOffsetY = mood === 'excited' ? -2 : 0;
 
@@ -107,7 +109,7 @@ export default function Mascot({
             cy={22 + eyeOffsetY}
             r={8}
             fill="none"
-            stroke={Colors.text.primary}
+            stroke={Colors.accents.mascotGlasses}
             strokeWidth={2.5}
           />
           <Circle
@@ -115,12 +117,12 @@ export default function Mascot({
             cy={22 + eyeOffsetY}
             r={8}
             fill="none"
-            stroke={Colors.text.primary}
+            stroke={Colors.accents.mascotGlasses}
             strokeWidth={2.5}
           />
           <Path
             d={`M47 ${22 + eyeOffsetY} L53 ${22 + eyeOffsetY}`}
-            stroke={Colors.text.primary}
+            stroke={Colors.accents.mascotGlasses}
             strokeWidth={2.5}
           />
         </>
@@ -146,8 +148,8 @@ export default function Mascot({
     <View style={styles.row}>
       <View style={{ width: size, height: size }}>{svg}</View>
       {message ? (
-        <View style={[styles.bubble, { backgroundColor: Colors.surface }]}>
-          <Text style={[styles.bubbleText, { color: Colors.text.primary }]}>{message}</Text>
+        <View style={[styles.bubble, { backgroundColor: colors.surface }]}>
+          <Text style={[styles.bubbleText, { color: colors.text.primary }]}>{message}</Text>
         </View>
       ) : null}
     </View>

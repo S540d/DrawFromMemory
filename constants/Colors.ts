@@ -1,7 +1,8 @@
 /**
  * Design Tokens - Merke und Male
- * "Warm Paper" Design-System
- * Warme, papiertexturartige Ästhetik mit klarem Layout
+ * Nur Farben, die in Light und Dark Mode gleich sind (Marke, Zeichenfarben, Schatten,
+ * Verläufe). Hintergründe, Flächen, Rahmen und Textfarben kommen ausschließlich aus
+ * `useTheme().colors` (services/ThemeContext.tsx), siehe Issue #435.
  */
 
 export const Colors = {
@@ -26,19 +27,6 @@ export const Colors = {
     warm: ['#FFB547', '#FF6B6B'] as const,
     cta: ['#0585AD', '#045B77'] as const,
     teal: ['#4ECDC4', '#44CF6C'] as const,
-  },
-
-  // UI Farben - "Warm Paper"
-  background: '#f7f2eb', // Warmes Cremeweiß - Papierton
-  surface: '#ffffff', // Rein weiß - Cards/Container
-  surfaceElevated: '#fdfaf5', // Leicht warmes Weiß für erhöhte Elemente
-  surfaceAlt: '#ede7dd', // Warmes Graubeige - Toolbar-Gruppen, Tab-Switcher
-  border: '#e8e0d5', // Warmes Graubeige - Rahmen
-  modalOverlay: 'rgba(0, 0, 0, 0.5)', // Halbtransparenter Overlay
-  text: {
-    primary: '#2c2c2c', // Fast Schwarz - Haupttext (WCAG AAA)
-    secondary: '#9c8b7a', // Warmes Graubraun - Sekundärtext
-    light: '#717171', // Grau - Platzhalter (WCAG AA compliant)
   },
 
   // Shadow-System (Soft & Modern)
@@ -119,6 +107,7 @@ export const Colors = {
   // statt als Hex-Literal an der Verwendungsstelle (Issue #334).
   accents: {
     dailyChallenge: '#F59E0B',
+    mascotGlasses: '#2c2c2c',
   },
 };
 
