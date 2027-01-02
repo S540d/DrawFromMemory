@@ -10,7 +10,7 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 import { useTranslation } from '@services/i18n';
-import Colors from '../constants/Colors';
+import { useTheme } from '@services/ThemeContext';
 import { BorderRadius, FontSize, FontWeight, Spacing } from '../constants/Layout';
 import type { MascotUnlock } from '@services/MascotManager';
 import MascotSparkle from './MascotSparkle';
@@ -31,6 +31,7 @@ const FADE_MS = 280;
 export default function MascotUnlockToast({ unlock, onHide }: Props) {
   const { t } = useTranslation();
   const reduceMotion = useReduceMotion();
+  const { colors } = useTheme();
   const translateY = useSharedValue(-80);
   const opacity = useSharedValue(0);
 
@@ -66,7 +67,11 @@ export default function MascotUnlockToast({ unlock, onHide }: Props) {
 
   return (
     <Animated.View
-      style={[styles.toast, animStyle]}
+      style={[
+        styles.toast,
+        { backgroundColor: colors.surface, borderColor: colors.accent, shadowColor: colors.accent },
+        animStyle,
+      ]}
       pointerEvents="none"
       testID="mascot-unlock-toast"
     >
@@ -75,10 +80,10 @@ export default function MascotUnlockToast({ unlock, onHide }: Props) {
         <Text style={styles.emoji}>🦎</Text>
       </View>
       <View style={styles.textCol}>
-        <Text style={styles.title} numberOfLines={1}>
+        <Text style={[styles.title, { color: colors.accent }]} numberOfLines={1}>
           {t('mascot.unlockToast.title')}
         </Text>
-        <Text style={styles.subtitle} numberOfLines={1}>
+        <Text style={[styles.subtitle, { color: colors.text.primary }]} numberOfLines={1}>
           {t('mascot.unlockToast.subtitle', { item: t(unlock.labelKey) })}
         </Text>
       </View>
@@ -96,11 +101,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     paddingVertical: Spacing.md,
     paddingHorizontal: Spacing.lg,
-    backgroundColor: Colors.surface,
     borderRadius: BorderRadius.xl,
     borderWidth: 1.5,
-    borderColor: Colors.accent,
-    shadowColor: Colors.accent,
     shadowOpacity: 0.25,
     shadowRadius: 12,
     shadowOffset: { width: 0, height: 4 },
@@ -124,14 +126,12 @@ const styles = StyleSheet.create({
   title: {
     fontSize: FontSize.xs,
     fontWeight: FontWeight.bold,
-    color: Colors.accent,
     textTransform: 'uppercase',
     letterSpacing: 0.8,
   },
   subtitle: {
     fontSize: FontSize.md,
     fontWeight: FontWeight.semibold,
-    color: Colors.text.primary,
     marginTop: 2,
   },
 });

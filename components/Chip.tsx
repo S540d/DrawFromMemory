@@ -4,6 +4,7 @@ import { useReduceMotion } from '../utils/useReduceMotion';
 import Animated, { useSharedValue, useAnimatedStyle, withSpring } from 'react-native-reanimated';
 import { Pressable } from 'react-native';
 import Colors from '../constants/Colors';
+import { useTheme } from '@services/ThemeContext';
 import { Spacing, FontSize, FontWeight, BorderRadius } from '../constants/Layout';
 
 type ChipVariant = 'outlined' | 'filled';
@@ -32,6 +33,7 @@ export function Chip({
 }) {
   const scale = useSharedValue(1);
   const reduceMotion = useReduceMotion();
+  const { colors } = useTheme();
 
   const animatedStyle = useAnimatedStyle(() => ({
     transform: [{ scale: scale.value }],
@@ -54,16 +56,16 @@ export function Chip({
     backgroundColor: isFilledSelected
       ? Colors.primary
       : variant === 'filled'
-        ? Colors.surface
+        ? colors.surface
         : 'transparent',
-    borderColor: isOutlinedSelected ? Colors.primary : Colors.border,
+    borderColor: isOutlinedSelected ? colors.primary : colors.border,
     opacity: disabled ? 0.4 : 1,
   };
 
   const textColor =
     isFilledSelected || (variant === 'outlined' && isOutlinedSelected)
-      ? Colors.primary
-      : Colors.text.secondary;
+      ? colors.primary
+      : colors.text.secondary;
 
   const finalTextColor = isFilledSelected ? Colors.drawing.white : textColor;
 

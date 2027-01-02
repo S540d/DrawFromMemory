@@ -162,7 +162,7 @@ CPU-Flood-Fill auf alten Android-Geräten (Nexus 6 / Adreno 420) — die GPU-Pip
 
 ## Theming & Speicherung
 
-`ThemeContext.tsx` stellt `useTheme()` bereit (`theme`: `'light'|'dark'`, `themeSetting`: `'light'|'dark'|'system'`, `colors`: typisiertes `ThemeColors`-Objekt, `setTheme()` persistiert in `StorageManager`). SSR/Hydration startet immer mit `'light'` (verhindert Hydration-Mismatch).
+`ThemeContext.tsx` stellt `useTheme()` bereit (`theme`: `'light'|'dark'`, `themeSetting`: `'light'|'dark'|'system'`, `colors`: typisiertes `ThemeColors`-Objekt, `setTheme()` persistiert in `StorageManager`). Hintergründe, Flächen, Rahmen und Textfarben gibt es **nur** dort (#435); `constants/Colors.ts` enthält nur themenunabhängige Farben (Marke, Zeichenfarben, Schatten, Verläufe). SSR/Hydration startet immer mit `'light'` (verhindert Hydration-Mismatch).
 
 `StorageManager` ist ein AsyncStorage-Wrapper mit In-Memory-Fallback für Web; Keys beginnen mit `@merke_male:`. Gespeicherte Felder: `progress`, `theme`, `language`, `sound_enabled`, `music_enabled`, `extra_time_mode`, `gallery`. `extra_time_mode` bleibt aus Rückwärtskompatibilität erhalten, steuert die Anzeigedauer aber nicht mehr — das übernimmt `AgeGroupManager` (eigener Key `@merke_male:age_group`).
 
